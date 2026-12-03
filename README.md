@@ -1,7 +1,7 @@
 ## Hi!! 👋 I am Rohit Gomladu
 
 - 🎓 B.Tech (EEE) at IIT Guwahati  
-- 💻 Interested in Electronics,VLSI, ML&DL
+- 💻 Interested in Electronics, VLSI, ML&DL
 - 🚀 I Learn by trying things  
 - 📫 reach me at r.gomladu@iitg.ac.in
 
